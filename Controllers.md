@@ -13,12 +13,12 @@ This controller is in charge of handling all actions related to the statements. 
 
 ## Methods
 
-#index
-#new
-#create
-#show
-#destroy
-#get_statement
-#verify_user
+# index
+# new
+# create
+# show
+# destroy
+# get_statement
+# verify_user
 
 
