@@ -1,0 +1,1 @@
+This page will explain at a high level how all models are connected to the controller and where helper functions are used.
