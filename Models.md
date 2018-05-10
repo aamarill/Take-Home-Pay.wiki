@@ -37,11 +37,27 @@ This method calculates the deduction for Medicare. To learn more checkout [[this
 This method calculates the FERS deduction. FERS is a pension system for Federal Employees, you can learn more about this system [[here | https://www.opm.gov/faqs/QA.aspx?fid=735eda40-61a8-45df-b6ad-47185f4c91a5&pid=d12b23bc-c379-43a6-be03-e2219b8bd488]].
 
 ### state_tax
+This method calculates the state tax owed. 
+
 ### oasdi_deduction
+This method calculates the old age, surviviors and disability (OASDI) deduction/tax.
+Go [[here | https://www.ssa.gov/policy/docs/quickfacts/prog_highlights/index.html]] to learn more about OASDI. 
+
 ### federal_tax
+This method calculates the federal tax owed.
+
 ### tsp_contribution
+This method calculates the [[TSP | https://www.tsp.gov/PlanParticipation/AboutTheTSP/index.html#whoAdministers]] contribution. The TSP is the retirement account that is offered to federal employees instead of a 401k plan. 
+
 ### roth_tsp_contribution
+This method calculates the roth [[TSP | https://www.tsp.gov/PlanParticipation/AboutTheTSP/index.html#whoAdministers]] contribution. 
+
 ### summed_deductions
+This method adds up all of the deductions calculated.
+
 ### take_home_pay
+This method calculates the final take-home pay amount.
+
 ### check_for_nil_values
+This method takes a hash and converts any `nil` attributes in it to `0.0` and returns the new hash with the modified values.
 
